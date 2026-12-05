@@ -3,385 +3,224 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Narayana Mano – IT Support Engineer</title>
-<meta name="description" content="IT Support Engineer with 7+ years of L1/L2 support, Active Directory, Intune, SCCM and IT asset management experience.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<title>Narayana Mano — IT Support Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#060A13; --panel:rgba(12,19,34,.78); --edge:#1D2B45; --text:#E5ECF7; --muted:#9BAAC4;
-  --cyan:#35D0F0; --green:#2EE59D; --amber:#FFB43A; --red:#FF5C6C;
-  --head:'Sora','Segoe UI',system-ui,sans-serif; --body:'Inter','Segoe UI',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
-}
+:root{--bg:#050b14;--panel:rgba(10,22,38,.72);--line:rgba(80,200,255,.18);--c1:#22d3ee;--c2:#34d399;--c3:#a78bfa;--tx:#e6f1ff;--mut:#8aa4bf;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;--sans:'Space Grotesk',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-#net{position:fixed;inset:0;width:100%;height:100%;z-index:-2}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 70% 10%,rgba(53,208,240,.10),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(46,229,157,.06),transparent 50%)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em}
-h2{font-size:clamp(30px,4.5vw,44px);font-weight:800;margin-bottom:34px}
-section{padding:80px 0}
-.card{background:var(--panel);border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(8px)}
-
-nav{position:sticky;top:0;z-index:20;background:rgba(6,10,19,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-family:var(--mono);font-weight:500;text-decoration:none;color:var(--cyan)}
-nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
-nav ul a{text-decoration:none;color:var(--muted);transition:color .2s}
-nav ul a:hover{color:var(--cyan)}
-
-.hero{padding:64px 0 40px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(46px,8vw,88px);font-weight:800}
-.role{font-family:var(--head);font-size:clamp(20px,2.6vw,28px);color:var(--cyan);margin:14px 0 22px}
-.lead{color:var(--muted);max-width:48ch;font-size:19px}
-.term{margin-top:26px;padding:16px 18px;font-family:var(--mono);font-size:14px;min-height:112px;max-width:460px}
-.term .p{color:var(--green)}.term .o{color:var(--muted)}
-.cur{display:inline-block;width:8px;height:15px;background:var(--cyan);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+body{background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+#net{position:fixed;inset:0;z-index:-2}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 20% 10%,rgba(34,211,238,.12),transparent 45%),radial-gradient(circle at 85% 80%,rgba(167,139,250,.12),transparent 45%),repeating-linear-gradient(0deg,rgba(255,255,255,.015) 0 1px,transparent 1px 3px)}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(5,11,20,.7);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav b{font-family:var(--mono);color:var(--c1)}
+nav div a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:.9rem;transition:.2s}
+nav div a:hover{color:var(--c1)}
+section{padding:90px 5vw;max-width:1180px;margin:auto}
+h2{font-family:var(--mono);font-size:1.6rem;margin-bottom:34px;color:var(--c1)}
+h2::before{content:"$ ";color:var(--c2)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-top:110px}
+.tag{font-family:var(--mono);color:var(--c2);font-size:.9rem}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.05;margin:10px 0;background:linear-gradient(90deg,#fff,var(--c1),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:shift 6s linear infinite}
+@keyframes shift{to{background-position:200%}}
+.role{font-family:var(--mono);font-size:1.2rem;color:var(--mut);min-height:2em}
+.role span{color:var(--c1)}
+.cur{display:inline-block;width:9px;height:1.1em;background:var(--c1);vertical-align:middle;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.btns{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
-.btn.pri{background:var(--cyan);color:#04202A}
-.btn.pri:hover{transform:translateY(-2px);box-shadow:0 10px 28px -8px var(--cyan)}
-.btn.sec{border:2px solid var(--edge);color:var(--text)}
-.btn.sec:hover{border-color:var(--cyan);color:var(--cyan)}
-
-/* rack */
-.rack{padding:14px;background:linear-gradient(#0A1222,#070D19);border:2px solid #25375A;border-radius:14px;box-shadow:0 30px 70px -30px #000,0 0 60px -20px rgba(53,208,240,.35)}
-.unit{display:flex;align-items:center;gap:12px;height:54px;margin-bottom:8px;padding:0 14px;border-radius:6px;background:linear-gradient(#17233B,#101A2E);border:1px solid #26385A;opacity:.35;filter:saturate(0);transition:opacity .6s,filter .6s}
-.unit.on{opacity:1;filter:none}
-.unit:last-child{margin-bottom:0}
-.u-name{font-family:var(--mono);font-size:11px;color:var(--muted);width:68px;flex:none}
-.leds{display:flex;gap:6px}
-.led{width:7px;height:7px;border-radius:50%;background:#22304D;transition:background .15s,box-shadow .15s}
-.led.g.lit{background:var(--green);box-shadow:0 0 8px var(--green)}
-.led.a.lit{background:var(--amber);box-shadow:0 0 8px var(--amber)}
-.led.c.lit{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
-.bays{display:flex;gap:5px;margin-left:auto}
-.bay{width:16px;height:30px;border-radius:2px;background:#0B1424;border:1px solid #2A3D61}
-.ports{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-left:auto;width:62%}
-.port{height:22px;border-radius:3px;background:#070D19;border:1px solid #2A3D61;position:relative}
-.port::after{content:"";position:absolute;top:3px;right:3px;width:4px;height:4px;border-radius:50%;background:#22304D;transition:background .15s,box-shadow .15s}
-.port.lit::after{background:var(--green);box-shadow:0 0 6px var(--green)}
-.port.act::after{background:var(--amber);box-shadow:0 0 6px var(--amber)}
-
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.stat{padding:26px}
-.stat b{display:block;font-family:var(--head);font-size:clamp(38px,5vw,56px);font-weight:800;color:var(--cyan);line-height:1}
-.stat span{display:block;margin-top:10px;color:var(--muted);font-size:15px}
-
-.about{display:grid;grid-template-columns:1fr 1.3fr;gap:56px}
-.about p{color:var(--muted);margin-bottom:16px;max-width:62ch}
-.about p.big{font-size:20px;color:var(--text)}
-
-.tl{position:relative;padding-left:34px}
-.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--edge)}
-.tl-line{position:absolute;left:8px;top:6px;width:2px;height:0;background:var(--cyan);box-shadow:0 0 12px var(--cyan);transition:height .15s linear}
-.job{position:relative;padding:26px 28px;margin-bottom:22px}
-.job::before{content:"";position:absolute;left:-34px;top:30px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--edge);transition:.3s}
-.job.in::before{border-color:var(--green);background:var(--green);box-shadow:0 0 12px var(--green)}
-.job h3{font-size:24px;font-weight:700}
-.co{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;color:var(--muted);font-size:15px;margin:4px 0 14px}
-.co em{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--cyan);background:rgba(53,208,240,.1);padding:2px 10px;border-radius:99px}
-.job ul{padding-left:20px;color:var(--muted);font-size:16px}
-.job li{margin-bottom:7px;max-width:78ch}
-.job li::marker{color:var(--cyan)}
-.earlier{color:var(--muted);font-size:15px}
-.earlier b{color:var(--text)}
-
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.sk{padding:24px}
-.sk h3{font-size:19px;margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:var(--mono);font-size:13px;padding:5px 12px;border-radius:6px;background:#0A1324;border:1px solid var(--edge);transition:.2s;cursor:default}
-.chip:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px);box-shadow:0 0 14px -4px var(--cyan)}
-
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.box{padding:26px}
-.box h3{font-size:20px;margin-bottom:12px}
-.box li{list-style:none;margin-bottom:10px;color:var(--muted);font-size:16px}
-.box li b{color:var(--text);font-weight:600}
-
-.contact{padding:60px 40px;text-align:center;border-color:#27507A;box-shadow:0 0 80px -30px var(--cyan)}
-.contact p{color:var(--muted)}
-footer{text-align:center;color:var(--muted);font-size:14px;padding:32px 0 48px}
-
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.lead{margin:18px 0 28px;color:var(--mut);max-width:560px}
+.btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:700;text-decoration:none;margin-right:12px;transition:.25s;border:1px solid var(--c1)}
+.btn.p{background:var(--c1);color:#001018}.btn.p:hover{box-shadow:0 0 28px var(--c1);transform:translateY(-3px)}
+.btn.s{color:var(--c1)}.btn.s:hover{background:rgba(34,211,238,.1);transform:translateY(-3px)}
+.rack{filter:drop-shadow(0 0 30px rgba(34,211,238,.25));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.led{animation:led 1.4s infinite}
+@keyframes led{0%,100%{opacity:1}50%{opacity:.15}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;margin-top:-30px}
+.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;backdrop-filter:blur(8px);transition:.3s}
+.stat:hover,.card:hover{border-color:var(--c1);transform:translateY(-5px);box-shadow:0 10px 40px rgba(34,211,238,.12)}
+.stat strong{display:block;font-family:var(--mono);font-size:2.2rem;color:var(--c2)}
+.stat span{color:var(--mut);font-size:.85rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.about p{color:var(--mut);margin-bottom:14px}
+.desk{width:100%;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card h3{font-size:1rem;color:var(--c1);margin-bottom:12px;font-family:var(--mono)}
+.chip{display:inline-block;font-size:.78rem;padding:4px 10px;margin:3px 2px;border-radius:99px;border:1px solid var(--line);color:var(--tx);background:rgba(34,211,238,.06);transition:.2s}
+.chip:hover{background:var(--c1);color:#001018}
+.tl{position:relative;padding-left:30px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:28px}
+.job::before{content:"";position:absolute;left:-39px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--c1);box-shadow:0 0 14px var(--c1)}
+.job h3{font-size:1.15rem}
+.job .meta{font-family:var(--mono);font-size:.82rem;color:var(--c2);margin:2px 0 10px}
+.job ul{padding-left:18px;color:var(--mut);font-size:.92rem}
+.job li{margin-bottom:6px}
+.job li b{color:var(--c1)}
+.switch{max-width:1180px;margin:0 auto;padding:0 5vw}
+.sw{background:linear-gradient(#16263a,#0b1624);border:1px solid var(--line);border-radius:10px;padding:14px 18px;display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-family:var(--mono);font-size:.7rem;color:var(--mut)}
+.port{width:18px;height:14px;border-radius:2px;background:#050b14;border:1px solid #1c3550;position:relative}
+.port::after{content:"";position:absolute;top:-5px;right:2px;width:5px;height:5px;border-radius:50%;background:var(--c2);box-shadow:0 0 6px var(--c2);animation:led 1.2s infinite}
+.contact{text-align:center}
+.contact a.big{display:block;font-family:var(--mono);font-size:clamp(1rem,3vw,1.5rem);color:var(--tx);text-decoration:none;margin:10px 0}
+.contact a.big:hover{color:var(--c1)}
+footer{text-align:center;padding:30px;color:var(--mut);font-family:var(--mono);font-size:.8rem;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-
-@media(max-width:860px){
-  .hero .wrap,.about,.two,.skills{grid-template-columns:1fr}
-  .stats{grid-template-columns:1fr 1fr}
-  nav ul{gap:16px;font-size:14px}
-}
-@media(prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  .rv{opacity:1;transform:none}
-  .unit{opacity:1;filter:none}
-}
+@media(max-width:820px){.hero,.about{grid-template-columns:1fr}.rack{max-width:260px;margin:auto}nav div a:nth-child(n+4){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<canvas id="net" aria-hidden="true"></canvas>
+<canvas id="net"></canvas>
+<nav><b>&gt; mano@helpdesk:~</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#exp">Experience</a><a href="#contact">Contact</a></div></nav>
 
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top">mano@helpdesk:~$</a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+<section class="hero" id="home">
+  <div>
+    <div class="tag">// system online · 7+ years uptime</div>
+    <h1>Narayana Mano</h1>
+    <div class="role">&gt; <span id="typed"></span><i class="cur"></i></div>
+    <p class="lead">Keeping 300+ users productive across Windows, Microsoft 365, Intune, Active Directory and secure remote access — with SLAs met and downtime minimised.</p>
+    <a class="btn p" href="#contact">Get in touch</a><a class="btn s" href="#exp">View experience</a>
   </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1>Narayana Mano</h1>
-      <p class="role">IT Support Engineer</p>
-      <p class="lead">I keep 300+ people working: fixing incidents fast, managing devices and identities, and writing the guides that stop the same ticket coming back.</p>
-      <div class="card term" id="term" aria-label="Terminal summary"><span class="cur"></span></div>
-      <div class="btns">
-        <a class="btn pri" href="#contact">Get in touch</a>
-        <a class="btn sec" href="#experience">See my experience</a>
-      </div>
-    </div>
-    <div class="rack" id="rack" role="img" aria-label="Illustration of a server rack with a network switch and blinking status lights"></div>
-  </div>
-</header>
-
-<section style="padding-top:32px">
-  <div class="wrap stats">
-    <div class="card stat rv"><b data-to="7" data-suffix="+">7+</b><span>years in IT support</span></div>
-    <div class="card stat rv"><b data-to="300" data-suffix="+">300+</b><span>users supported at once</span></div>
-    <div class="card stat rv"><b data-to="98" data-suffix="%">98%</b><span>asset accuracy, up from 72%</span></div>
-    <div class="card stat rv"><b data-to="20" data-suffix="%">20%</b><span>faster cross-team escalations</span></div>
-  </div>
+  <svg class="rack" viewBox="0 0 280 380" aria-label="Server rack">
+    <rect x="20" y="10" width="240" height="360" rx="10" fill="#0b1624" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2"/>
+    <g id="units"></g>
+  </svg>
 </section>
+
+<section style="padding-top:0"><div class="stats rv">
+  <div class="stat"><strong data-n="7" data-s="+">0</strong><span>Years in IT support</span></div>
+  <div class="stat"><strong data-n="300" data-s="+">0</strong><span>Users supported</span></div>
+  <div class="stat"><strong data-n="98" data-s="%">0</strong><span>Asset accuracy (from 72%)</span></div>
+  <div class="stat"><strong data-n="20" data-s="%">0</strong><span>Faster escalations</span></div>
+</div></section>
 
 <section id="about">
-  <div class="wrap about">
-    <h2 class="rv">About me</h2>
-    <div class="rv">
-      <p class="big">I provide L1/L2 support across Windows, Microsoft 365, endpoint hardware and remote-access setups.</p>
-      <p>My work covers the full user lifecycle: Active Directory and Azure AD accounts, MFA, onboarding and secure offboarding, plus patching and software deployment with SCCM and Intune.</p>
-      <p>I also care about what happens after the fix. I document recurring root causes, write SOPs and self-service guides, and mentor junior engineers so the whole team resolves issues faster.</p>
+  <h2>about --me</h2>
+  <div class="about rv">
+    <div>
+      <p>IT Support Engineer with hands-on L1/L2 experience across helpdesk, endpoint management, identity &amp; access and IT asset lifecycle — from imaging a new laptop to securely wiping a leaver's device.</p>
+      <p>Experienced in Active Directory lifecycle management, SCCM / Intune patching, VPN troubleshooting and ServiceNow incident handling. I document root causes, write SOPs and mentor junior engineers so problems stay fixed.</p>
+      <p style="color:var(--c2);font-family:var(--mono)">Languages: English · Tamil · Telugu</p>
     </div>
+    <svg class="desk" viewBox="0 0 400 260" aria-label="IT desk">
+      <rect width="400" height="260" fill="#08121f"/>
+      <rect x="0" y="200" width="400" height="60" fill="#10213a"/><rect x="0" y="196" width="400" height="6" fill="#1d3a5c"/>
+      <rect x="60" y="50" width="160" height="100" rx="6" fill="#0b1624" stroke="#22d3ee"/>
+      <g font-family="monospace" font-size="9" fill="#34d399"><text x="70" y="70">$ ping 10.0.0.1</text><text x="70" y="85">reply: 2ms</text><text x="70" y="100" fill="#22d3ee">$ vpn status: UP</text><text x="70" y="115" fill="#a78bfa">ticket #INC0421 ✔</text></g>
+      <text x="70" y="132" font-family="monospace" font-size="9" fill="#22d3ee">$ <tspan class="led">▍</tspan></text>
+      <rect x="135" y="150" width="10" height="30" fill="#1d3a5c"/><rect x="110" y="178" width="60" height="6" rx="3" fill="#1d3a5c"/>
+      <rect x="245" y="70" width="90" height="70" rx="5" fill="#0b1624" stroke="#a78bfa"/>
+      <path d="M255 125l20-25 18 12 22-30" stroke="#a78bfa" stroke-width="2" fill="none"/>
+      <rect x="260" y="152" width="60" height="4" fill="#1d3a5c"/><rect x="285" y="140" width="8" height="14" fill="#1d3a5c"/>
+      <rect x="90" y="186" width="110" height="10" rx="3" fill="#22344d"/>
+      <rect x="215" y="176" width="26" height="20" rx="3" fill="#22344d"/>
+      <rect x="330" y="150" width="48" height="46" rx="3" fill="#10213a" stroke="#22d3ee" stroke-opacity=".5"/>
+      <circle cx="342" cy="162" r="3" fill="#34d399" class="led"/><circle cx="352" cy="162" r="3" fill="#22d3ee" class="led" style="animation-delay:.4s"/>
+      <rect x="338" y="176" width="32" height="3" fill="#1d3a5c"/><rect x="338" y="183" width="32" height="3" fill="#1d3a5c"/>
+      <path d="M20 230q40-20 80 0" stroke="#34d399" stroke-width="2" fill="none" opacity=".6"/>
+    </svg>
   </div>
 </section>
 
-<section id="experience">
-  <div class="wrap">
-    <h2 class="rv">Experience</h2>
-    <div class="tl" id="tl">
-      <div class="tl-line" id="tlLine"></div>
-
-      <article class="card job">
-        <h3>IT Support Specialist</h3>
-        <div class="co"><span>SharpBrains, Chennai</span><em>Aug 2026 – Present</em></div>
-        <ul>
-          <li>On-site support for Windows, macOS and Linux devices, laptops, mobiles, printers and peripherals.</li>
-          <li>Manage corporate devices through Microsoft Intune: enrolment, compliance, app deployment and lifecycle.</li>
-          <li>Resolve incidents and requests in ServiceNow with accurate documentation, SLA adherence and clear escalation to Level 2.</li>
-          <li>Run the IT asset lifecycle: inventory, deployment, warranty, redeployment, disposal and vendor coordination.</li>
-        </ul>
-      </article>
-
-      <article class="card job">
-        <h3>IT Support Engineer (Remote/Hybrid)</h3>
-        <div class="co"><span>Sealead Shipping, Chennai</span><em>Jul 2026 – Aug 2026</em></div>
-        <ul>
-          <li>Owned the asset lifecycle for 200+ laptops, peripherals and mobile devices across onsite and remote users.</li>
-          <li>Managed software and hardware licences, warranties and renewals with vendors to avoid lapses.</li>
-          <li>Handled joiner and leaver provisioning: imaging, asset tagging, account setup, secure data wiping and equipment recovery.</li>
-          <li>Wrote SOPs, knowledge base articles and self-service guides that reduced repeat incidents.</li>
-        </ul>
-      </article>
-
-      <article class="card job">
-        <h3>IT Support Engineer (Remote/Hybrid)</h3>
-        <div class="co"><span>House of Shipping, Chennai</span><em>Feb 2025 – Jun 2026</em></div>
-        <ul>
-          <li>Supported 200+ global users across onsite and remote environments, resolving hardware, software, network and access incidents.</li>
-          <li>Configured new-joiner laptops and accounts with timely, secure access to Microsoft 365 and Azure AD.</li>
-          <li>Supported MFA deployment and identity-security initiatives.</li>
-          <li>Deployed OS updates and security patches, and ran endpoint health checks to maintain compliance.</li>
-        </ul>
-      </article>
-
-      <article class="card job">
-        <h3>System Engineer</h3>
-        <div class="co"><span>Alivelu Enterprises Pvt. Ltd.</span><em>Nov 2021 – Jan 2025</em></div>
-        <ul>
-          <li>Delivered L1/L2 support to 300+ users across Windows, Microsoft 365, hardware and applications.</li>
-          <li>Administered the Active Directory lifecycle: provisioning, password resets, group policies, access reviews and deprovisioning.</li>
-          <li>Managed patching and software deployment through SCCM.</li>
-          <li>Raised asset-register accuracy from 72% to 98% with quarterly audits and CMDB upkeep.</li>
-          <li>Cut cross-team escalation turnaround by 20% by working with network and server teams on root causes.</li>
-          <li>Mentored junior engineers on ticket management and troubleshooting.</li>
-        </ul>
-      </article>
-
-      <p class="earlier"><b>Earlier:</b> Desktop Support Engineer, Lambiga Resources Private Limited (Apr 2020 – Aug 2021) · Customer Care Executive, Teleperformance (Sep 2018 – Oct 2019)</p>
-    </div>
-  </div>
-</section>
+<div class="switch rv"><div class="sw">SW-CORE-01 &nbsp;<span id="ports" style="display:flex;gap:6px;flex-wrap:wrap"></span></div></div>
 
 <section id="skills">
-  <div class="wrap">
-    <h2 class="rv">Skills</h2>
-    <div class="skills">
-      <div class="card sk rv"><h3>Helpdesk and ITSM</h3><div class="chips"><span class="chip">ServiceNow</span><span class="chip">JIRA</span><span class="chip">L1/L2 support</span><span class="chip">SLA management</span><span class="chip">ITIL</span><span class="chip">RCA</span></div></div>
-      <div class="card sk rv"><h3>Identity and access</h3><div class="chips"><span class="chip">Active Directory</span><span class="chip">Azure AD</span><span class="chip">JumpCloud</span><span class="chip">MFA</span><span class="chip">Group Policy</span><span class="chip">Onboarding / offboarding</span></div></div>
-      <div class="card sk rv"><h3>Endpoint and assets</h3><div class="chips"><span class="chip">SCCM</span><span class="chip">Intune</span><span class="chip">Patch management</span><span class="chip">Asset register</span><span class="chip">CMDB</span><span class="chip">Licence tracking</span></div></div>
-      <div class="card sk rv"><h3>Networking</h3><div class="chips"><span class="chip">TCP/IP</span><span class="chip">LAN/WAN</span><span class="chip">VPN setup</span><span class="chip">Remote access</span></div></div>
-      <div class="card sk rv"><h3>Platforms</h3><div class="chips"><span class="chip">Windows 10/11 &amp; Server</span><span class="chip">Microsoft 365</span><span class="chip">Exchange Online</span><span class="chip">Teams</span><span class="chip">Google Workspace</span></div></div>
-      <div class="card sk rv"><h3>Security and tools</h3><div class="chips"><span class="chip">Microsoft Defender</span><span class="chip">Antivirus</span><span class="chip">TeamViewer</span><span class="chip">AnyDesk</span><span class="chip">LogMeIn</span><span class="chip">N8N</span><span class="chip">Slack</span></div></div>
-    </div>
+  <h2>cat skills.conf</h2>
+  <div class="grid rv" id="skillgrid"></div>
+</section>
+
+<section id="exp">
+  <h2>history | grep experience</h2>
+  <div class="tl rv">
+    <div class="job card"><h3>IT Support Specialist</h3><div class="meta">SharpBrains, Chennai · Aug 2026 – Present</div><ul>
+      <li>On-site end-user support for <b>Windows, macOS and Linux</b> devices, mobile, printers and peripherals.</li>
+      <li>Manage corporate devices through <b>Microsoft Intune</b>: enrolment, compliance, app deployment and lifecycle.</li>
+      <li>Resolve incidents and requests in <b>ServiceNow</b> with SLA adherence, escalation and L2 coordination.</li>
+      <li>Own IT asset lifecycle: inventory, deployment, warranty, redeployment, disposal and vendor coordination.</li></ul></div>
+    <div class="job card"><h3>IT Support Engineer (Remote/Hybrid)</h3><div class="meta">Sealead Shipping, Chennai · Jul 2026 – Aug 2026</div><ul>
+      <li>Owned lifecycle of <b>200+ laptops</b>, peripherals and mobile devices for onsite and remote users.</li>
+      <li>Managed licences, warranties and renewals to avoid lapses and keep vendors compliant.</li>
+      <li>Ran provisioning/de-provisioning: imaging, asset tagging, account setup and secure data wiping.</li>
+      <li>Resolved VPN, connectivity and endpoint issues within SLA; authored SOPs and self-service guides.</li></ul></div>
+    <div class="job card"><h3>IT Support Engineer (Remote/Hybrid)</h3><div class="meta">House of Shipping, Chennai · Feb 2025 – Jun 2026</div><ul>
+      <li>End-to-end support for <b>200+ global users</b> across hardware, software, network and access incidents.</li>
+      <li>Onboarded new joiners with secure Microsoft 365 and Azure AD access.</li>
+      <li>Supported <b>MFA deployment</b> and identity-security initiatives.</li>
+      <li>Deployed OS updates and patches; drove vendor and cross-team escalations to resolution.</li></ul></div>
+    <div class="job card"><h3>System Engineer</h3><div class="meta">Alivelu Enterprises Pvt. Ltd. · Nov 2021 – Jan 2025</div><ul>
+      <li>L1/L2 support for <b>300+ users</b>: Windows, Microsoft 365, hardware and applications.</li>
+      <li>Administered <b>Active Directory</b> lifecycle, group policy, access reviews and deprovisioning.</li>
+      <li>Managed patching and software deployment via <b>SCCM</b>.</li>
+      <li>Raised asset-register accuracy <b>from 72% to 98%</b> via quarterly audits and CMDB upkeep.</li>
+      <li>Cut escalation turnaround by <b>20%</b> through RCA with network and server teams; mentored juniors.</li></ul></div>
+    <div class="job card"><h3>Earlier Roles</h3><div class="meta">2018 – 2021</div><ul>
+      <li>Desktop Support Engineer — Lambiga Resources Private Limited (Apr 2020 – Aug 2021)</li>
+      <li>Customer Care Executive — Teleperformance (Sep 2018 – Oct 2019)</li></ul></div>
   </div>
 </section>
 
 <section>
-  <div class="wrap two">
-    <div class="card box rv">
-      <h3>Certification</h3>
-      <ul><li><b>Microsoft 365 Certified: Fundamentals (MS-900)</b><br>Udemy</li></ul>
-    </div>
-    <div class="card box rv">
-      <h3>Education</h3>
-      <ul>
-        <li><b>Bachelor of Commerce (Honours)</b><br>Asian International University, India (2026)</li>
-        <li><b>Diploma in Engineering</b><br>PACR Polytechnic College, India (2017)</li>
-      </ul>
-    </div>
+  <h2>ls credentials/</h2>
+  <div class="grid rv">
+    <div class="card"><h3>Certification</h3>Microsoft 365 Certified: Fundamentals (MS-900) — Udemy</div>
+    <div class="card"><h3>Education</h3>Diploma in ECE — PACR Polytechnic College, India (2017)</div>
   </div>
 </section>
 
-<section id="contact" style="padding-top:20px">
-  <div class="wrap">
-    <div class="card contact rv">
-      <h2 style="margin-bottom:14px">Need reliable IT support?</h2>
-      <p>I'm happy to talk about roles in IT support, endpoint management and asset management.</p>
-      <div class="btns" style="justify-content:center">
-        <a class="btn pri" href="mailto:narayanamano.it@gmail.com">Email me</a>
-        <a class="btn sec" href="tel:+919398651789">+91 93986 51789</a>
-        <a class="btn sec" href="https://www.linkedin.com/in/manonarayana/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
+<section id="contact" class="contact">
+  <h2>ping mano</h2>
+  <div class="rv">
+    <p style="color:var(--mut)">Open to IT support, infrastructure and endpoint-management opportunities.</p><br>
+    <a class="big" href="mailto:narayanamano1@outlook.com">✉ narayanamano1@outlook.com</a>
+    <a class="big" href="tel:+919398651789">☎ +91-9398651789</a>
+    <a class="big" href="https://linkedin.com/in/manonarayana" target="_blank" rel="noopener">in/manonarayana</a>
   </div>
 </section>
-
-<footer>© <span id="yr"></span> Narayana Mano · Chennai, India</footer>
+<footer>© Narayana Mano · Built with 100% uptime ☕</footer>
 
 <script>
-(function(){
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  /* ---- Server rack: units power on one by one, LEDs blink ---- */
-  var rack = document.getElementById('rack'), units = [], leds = [], ports = [];
-  var defs = [['SRV-01','s'],['SW-CORE','w'],['SRV-02','s'],['NAS-01','n'],['FW-01','s']];
-  defs.forEach(function(d){
-    var u = document.createElement('div'); u.className = 'unit';
-    var h = '<span class="u-name">' + d[0] + '</span>';
-    if(d[1] === 'w'){
-      h += '<div class="ports">' + new Array(13).join('<i class="port"></i>') + '</div>';
-    } else {
-      h += '<div class="leds"><i class="led g"></i><i class="led a"></i><i class="led c"></i><i class="led g"></i></div>';
-      if(d[1] === 'n') h += '<div class="bays">' + new Array(5).join('<i class="bay"></i>') + '</div>';
-    }
-    u.innerHTML = h; rack.appendChild(u); units.push(u);
-    leds = leds.concat([].slice.call(u.querySelectorAll('.led')));
-    ports = ports.concat([].slice.call(u.querySelectorAll('.port')));
-  });
-  if(reduce){
-    leds.forEach(function(l,i){ if(i % 3 !== 1) l.classList.add('lit'); });
-    ports.forEach(function(p,i){ if(i % 4) p.classList.add('lit'); });
-  } else {
-    units.forEach(function(u,i){ setTimeout(function(){ u.classList.add('on'); }, 500 + i*450); });
-    setInterval(function(){
-      leds.forEach(function(l){ if(l.parentNode.parentNode.classList.contains('on') && Math.random() < .35) l.classList.toggle('lit'); });
-      ports.forEach(function(p){
-        if(!p.parentNode.parentNode.classList.contains('on')) return;
-        var r = Math.random();
-        p.classList.toggle('lit', r > .15);
-        p.classList.toggle('act', r > .6);
-      });
-    }, 260);
-  }
-
-  /* ---- Terminal typing ---- */
-  var term = document.getElementById('term');
-  var lines = [['$ whoami','narayana-mano · it support engineer'],['$ uptime','7+ years · 300+ users supported'],['$ systemctl status support','active (running)']];
-  if(reduce){
-    term.innerHTML = lines.map(function(l){ return '<div><span class="p">' + l[0] + '</span></div><div class="o">' + l[1] + '</div>'; }).join('');
-  } else {
-    var li = 0;
-    (function nextLine(){
-      if(li >= lines.length) return;
-      var row = document.createElement('div'), out = document.createElement('div');
-      out.className = 'o'; row.innerHTML = '<span class="p"></span>';
-      var cur = term.querySelector('.cur'); term.insertBefore(row, cur); term.insertBefore(out, cur);
-      var txt = lines[li][0], i = 0, span = row.firstChild;
-      (function type(){
-        span.textContent = txt.slice(0, ++i);
-        if(i < txt.length) return setTimeout(type, 45);
-        setTimeout(function(){ out.textContent = lines[li][1]; li++; setTimeout(nextLine, 500); }, 350);
-      })();
-    })();
-  }
-
-  /* ---- Network background: drifting nodes, links and travelling packets ---- */
-  var cv = document.getElementById('net'), cx = cv.getContext('2d'), W, H, nodes = [], pk = [];
-  function size(){
-    var dpr = Math.min(devicePixelRatio || 1, 2);
-    W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
-    var n = Math.max(24, Math.min(70, Math.round(W*H/22000)));
-    nodes = []; for(var i=0;i<n;i++) nodes.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()<.15?3.2:1.8});
-  }
-  function frame(){
-    cx.clearRect(0,0,W,H);
-    var maxD = 170, links = [];
-    nodes.forEach(function(a){ if(!reduce){ a.x += a.vx; a.y += a.vy; if(a.x<0||a.x>W) a.vx*=-1; if(a.y<0||a.y>H) a.vy*=-1; } });
-    for(var i=0;i<nodes.length;i++) for(var j=i+1;j<nodes.length;j++){
-      var a = nodes[i], b = nodes[j], d = Math.hypot(a.x-b.x, a.y-b.y);
-      if(d < maxD){ links.push([a,b]); cx.strokeStyle = 'rgba(53,208,240,' + (.22*(1-d/maxD)) + ')'; cx.lineWidth = 1; cx.beginPath(); cx.moveTo(a.x,a.y); cx.lineTo(b.x,b.y); cx.stroke(); }
-    }
-    nodes.forEach(function(a){ cx.fillStyle = a.r > 3 ? 'rgba(46,229,157,.8)' : 'rgba(155,170,196,.55)'; cx.beginPath(); cx.arc(a.x,a.y,a.r,0,6.283); cx.fill(); });
-    if(!reduce){
-      if(links.length && pk.length < 14 && Math.random() < .08){ var l = links[Math.floor(Math.random()*links.length)]; pk.push({a:l[0],b:l[1],t:0,s:.012+Math.random()*.012,c:Math.random()<.3?'255,180,58':'53,208,240'}); }
-      pk = pk.filter(function(p){ p.t += p.s; if(p.t >= 1) return false;
-        var x = p.a.x + (p.b.x-p.a.x)*p.t, y = p.a.y + (p.b.y-p.a.y)*p.t;
-        cx.fillStyle = 'rgb(' + p.c + ')'; cx.shadowColor = 'rgb(' + p.c + ')'; cx.shadowBlur = 10; cx.beginPath(); cx.arc(x,y,2.4,0,6.283); cx.fill(); cx.shadowBlur = 0; return true; });
-      requestAnimationFrame(frame);
-    }
-  }
-  size(); frame();
-  var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ size(); if(reduce) frame(); }, 200); });
-
-  /* ---- Reveal + count-up ---- */
-  function count(el){
-    if(reduce) return;
-    var to = +el.dataset.to, suf = el.dataset.suffix || '', t0 = performance.now();
-    (function tick(t){ var p = Math.min((t-t0)/1400,1), e = 1-Math.pow(1-p,3); el.textContent = Math.round(to*e) + suf; if(p<1) requestAnimationFrame(tick); })(t0);
-  }
-  var io = new IntersectionObserver(function(es){ es.forEach(function(e){
-    if(!e.isIntersecting) return;
-    e.target.classList.add('in'); var n = e.target.querySelector('[data-to]'); if(n) count(n); io.unobserve(e.target);
-  }); }, {threshold:.2});
-  document.querySelectorAll('.rv,.job').forEach(function(el){ io.observe(el); });
-
-  /* ---- Timeline line follows scroll ---- */
-  var tl = document.getElementById('tl'), line = document.getElementById('tlLine');
-  function prog(){ var r = tl.getBoundingClientRect(); line.style.height = Math.max(0, Math.min(r.height-12, innerHeight*.6 - r.top)) + 'px'; }
-  addEventListener('scroll', prog, {passive:true}); prog();
-})();
+// server rack
+var u='',cols=['#34d399','#22d3ee','#a78bfa','#fbbf24'];
+for(var i=0;i<7;i++){var y=24+i*48;
+u+='<rect x="34" y="'+y+'" width="212" height="40" rx="4" fill="#12233a" stroke="#1d3a5c"/>';
+for(var k=0;k<6;k++)u+='<rect x="'+(44+k*14)+'" y="'+(y+22)+'" width="10" height="10" fill="#050b14" stroke="#1c3550"/>';
+u+='<rect x="140" y="'+(y+8)+'" width="50" height="4" fill="#1d3a5c"/><rect x="140" y="'+(y+16)+'" width="34" height="4" fill="#1d3a5c"/>';
+for(var j=0;j<3;j++)u+='<circle class="led" cx="'+(214+j*10)+'" cy="'+(y+14)+'" r="3" fill="'+cols[(i+j)%4]+'" style="animation-delay:'+((i*.3+j*.5)%1.6)+'s;animation-duration:'+(.8+((i+j)%3)*.5)+'s"/>';}
+document.getElementById('units').innerHTML=u;
+// switch ports
+var p='';for(var i=0;i<24;i++)p+='<i class="port" style="animation:none"></i>';
+document.getElementById('ports').innerHTML=p;
+document.querySelectorAll('.port').forEach(function(e,i){e.style.setProperty('--d',i);e.firstChild;e.style.cssText+=';';var s=document.createElement('style');});
+document.querySelectorAll('.port').forEach(function(e,i){e.animate([{opacity:1},{opacity:.3},{opacity:1}],{duration:700+Math.random()*1500,iterations:Infinity,delay:i*90});});
+// typing
+var roles=['IT Support Engineer','Endpoint & Intune Admin','Active Directory Specialist','Network Troubleshooter'],ri=0,ci=0,del=false,t=document.getElementById('typed');
+(function type(){var r=roles[ri];t.textContent=r.slice(0,ci);if(!del&&ci<r.length)ci++;else if(!del){del=true;return setTimeout(type,1400)}else if(del&&ci>0)ci--;else{del=false;ri=(ri+1)%roles.length}setTimeout(type,del?35:75)})();
+// skills
+var S={'Helpdesk & Ticketing':['ServiceNow ITSM','JIRA','L1/L2 Resolution','SLA Management','RCA'],
+'Identity & Access':['Active Directory','Azure AD','JumpCloud','MFA','Onboarding/Offboarding','Group Policy'],
+'Endpoint & Assets':['Microsoft Intune','SCCM','Patch Management','Asset Register','CMDB','Warranty Tracking'],
+'Networking':['TCP/IP','LAN/WAN','VPN Setup','Remote Access','Network Troubleshooting'],
+'Security':['Microsoft Defender','Antivirus','Patch Compliance','Endpoint Policy'],
+'Platforms':['Windows 10/11 & Server','macOS','Linux','Microsoft 365','Google Workspace','Exchange Online','Teams'],
+'Remote Tools':['TeamViewer','AnyDesk','LogMeIn'],
+'Docs & Process':['SOP & KB Authoring','ITIL','N8N Automation','Slack','Vendor Coordination']};
+var g='';for(var k in S)g+='<div class="card"><h3>'+k+'</h3>'+S[k].map(function(x){return'<span class="chip">'+x+'</span>'}).join('')+'</div>';
+document.getElementById('skillgrid').innerHTML=g;
+// reveal + counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(function(c){var n=+c.dataset.n,s=0;(function f(){s+=Math.ceil(n/40);if(s>=n)s=n;c.textContent=s+c.dataset.s;if(s<n)requestAnimationFrame(f)})()});io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+// network canvas
+var cv=document.getElementById('net'),x=cv.getContext('2d'),W,H,N=[],m={x:-999,y:-999};
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;N=[];for(var i=0;i<Math.min(90,W/16);i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:Math.random()-.5,vy:Math.random()-.5})}
+rs();addEventListener('resize',rs);addEventListener('mousemove',function(e){m.x=e.clientX;m.y=e.clientY});
+var pk=[];
+(function d(){x.clearRect(0,0,W,H);
+N.forEach(function(a,i){a.x+=a.vx*.5;a.y+=a.vy*.5;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+x.fillStyle='rgba(34,211,238,.7)';x.fillRect(a.x-1.5,a.y-1.5,3,3);
+for(var j=i+1;j<N.length;j++){var b=N[j],dx=a.x-b.x,dy=a.y-b.y,dd=dx*dx+dy*dy;if(dd<20000){x.strokeStyle='rgba(34,211,238,'+(.18*(1-dd/20000))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();if(Math.random()<.0004)pk.push({a:a,b:b,t:0})}}
+var mx=a.x-m.x,my=a.y-m.y;if(mx*mx+my*my<22000){x.strokeStyle='rgba(167,139,250,.5)';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(m.x,m.y);x.stroke()}});
+pk=pk.filter(function(q){q.t+=.03;x.fillStyle='#34d399';x.beginPath();x.arc(q.a.x+(q.b.x-q.a.x)*q.t,q.a.y+(q.b.y-q.a.y)*q.t,3,0,7);x.fill();return q.t<1});
+requestAnimationFrame(d)})();
 </script>
 </body>
 </html>
